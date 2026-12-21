@@ -1,6 +1,6 @@
 <body style="font-style:cursive;background:#a9a9a9;font-color:#000000">
 <H1> INSERT INFORMATION </h1>
-<input type="text" placeholder"Insert your name">
+<input type="text" placeholder="Insert your name">
 <br>
 Select your gender:<br>
 <label><input type="radio" name="gender" value="male"> Male</label>
@@ -54,7 +54,7 @@ Rate my coding level:<br>
 </head>
 <body style="font-style:cursive;background:#a9a9a9;font-color:#000000">
 <H1> INSERT INFORMATION </h1>
-<input type="text" placeholder"Insert your name">
+<input type="text" placeholder="Insert your name">
 <br>
 Select your gender:<br>
 <label><input type="radio" name="gender" value="male"> Male</label>
