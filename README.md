@@ -103,4 +103,3 @@ Rate my coding level:<br>
 </html>
 </textarea>
 </body>
-</html>
