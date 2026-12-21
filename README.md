@@ -1,9 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset ="UTF-8">
-<title> form </title>
-</head>
 <body style="font-style:cursive;background:#a9a9a9;font-color:#000000">
 <H1> INSERT INFORMATION </h1>
 <input type="text" placeholder"Insert your name">
